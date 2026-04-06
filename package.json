@@ -1,0 +1,17 @@
+{
+  "name": "parchis-5p",
+  "private": true,
+  "version": "0.1.0",
+  "description": "TypeScript monorepo for a LAN multiplayer board game project.",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "build": "pnpm exec tsc -b tsconfig.json",
+    "dev": "pnpm -r --parallel run dev",
+    "test": "pnpm -r run test",
+    "lint": "pnpm -r run lint"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
+

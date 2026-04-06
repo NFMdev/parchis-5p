@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/shared-protocol" },
+    { "path": "./packages/game-engine" },
+    { "path": "./apps/mobile-app" },
+    { "path": "./apps/local-server" }
+  ]
+}
+

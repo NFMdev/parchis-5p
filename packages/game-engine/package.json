@@ -1,0 +1,23 @@
+{
+  "name": "@parchis-5p/game-engine",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "pnpm exec tsc -b tsconfig.json",
+    "dev": "pnpm exec tsc -w -p tsconfig.json --preserveWatchOutput",
+    "test": "pnpm exec tsc -p tsconfig.test.json && node --test dist-test/tests/*.test.js",
+    "lint": "node -e \"console.log('No linter configured for @parchis-5p/game-engine yet.')\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2"
+  }
+}

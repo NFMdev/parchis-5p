@@ -1,0 +1,22 @@
+{
+  "name": "@parchis-5p/local-server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "pnpm exec tsc -b tsconfig.json",
+    "dev": "pnpm exec tsc -w -p tsconfig.json --preserveWatchOutput",
+    "start": "node dist/index.js",
+    "test": "pnpm exec tsc -p tsconfig.test.json && node --test dist-test/tests/*.test.js",
+    "lint": "node -e \"console.log('No linter configured for @parchis-5p/local-server yet.')\""
+  },
+  "dependencies": {
+    "@parchis-5p/game-engine": "workspace:*",
+    "@parchis-5p/shared-protocol": "workspace:*",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/ws": "^8.5.14"
+  }
+}

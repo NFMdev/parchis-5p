@@ -1,0 +1,23 @@
+{
+  "name": "@parchis-5p/shared-protocol",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "pnpm exec tsc -b tsconfig.json",
+    "dev": "pnpm exec tsc -w -p tsconfig.json --preserveWatchOutput",
+    "test": "node -e \"console.log('No tests configured for @parchis-5p/shared-protocol yet.')\"",
+    "lint": "node -e \"console.log('No linter configured for @parchis-5p/shared-protocol yet.')\""
+  },
+  "dependencies": {
+    "@parchis-5p/game-engine": "workspace:*"
+  }
+}
